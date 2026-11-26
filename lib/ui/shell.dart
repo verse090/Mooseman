@@ -109,8 +109,11 @@ class _DesktopShellState extends State<DesktopShell> {
                           padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
                           child: Row(children: [
                             Text('640 × 360 · ${s.p.fps} fps', style: Theme.of(context).textTheme.bodySmall),
-                            const Spacer(),
-                            Text('Space play · , . step · Ctrl+Z undo · right-click for more', style: Theme.of(context).textTheme.bodySmall),
+                            const SizedBox(width: 16),
+                            Expanded(
+                              child: Text('Space play · , . step · Ctrl+Z undo · right-click for more',
+                                  textAlign: TextAlign.right, maxLines: 1, overflow: TextOverflow.ellipsis, style: Theme.of(context).textTheme.bodySmall),
+                            ),
                           ]),
                         ),
                       ])
